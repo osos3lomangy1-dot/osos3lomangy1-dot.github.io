@@ -1,8 +1,8 @@
 {
   "latest_version": "1.0.24",
-  "latest_build_number": 30,
-  "download_url": "https://github.com/osos3lomangy1-dot/osos3lomangy1-dot.github.io/releases/download/v1.0.24%2B30/Bay3ahERP_Setup_v1.0.24.exe",
-  "sha256": "c93c6ffa025c7c5aef75e475f4fa08d59ab507c627424621c65b271dde8e4f7b",
+  "latest_build_number": 31,
+  "download_url": "https://github.com/osos3lomangy1-dot/osos3lomangy1-dot.github.io/releases/download/v1.0.24%2B31/Bay3ahERP_Setup_v1.0.24.exe",
+  "sha256": "0caeb129cbac29df0159cf1da86f83a584ece00988cf4fa2c3a56b87a6597df0",
   "release_notes": "## تحديث نظام بيعة v1.0.24\r\n- **ملخص المدير وتقسيم الأرباح:** متابعة فورية للمبيعات والأرباح وتوزيع الإيرادات تلقائياً (بضاعة / مصاريف / احتياطي / ربح صافي) من لوحة التحكم.\r\n- **وضع الخصوصية الفوري:** إخفاء أرقام المبيعات والأرباح عن المتواجدين بنقرة واحدة أو باختصار Ctrl+H.\r\n- **تحليل المقاسات والألوان:** معرفة أكثر المقاسات والألوان مبيعاً لتفادي تجميد رأس المال وتسهيل طلب البضاعة.\r\n- **حماية هامش الربح في المشتريات:** تنبيه فوري وتحديث سريع لسعر البيع عند تغيّر تكلفة الشراء.\r\n- **مرتجعات الأقساط واستيراد Excel:** تسوية عقود التقسيط بدقة ودعم كامل لاستيراد تفاصيل الفواتير وطرق الدفع من Excel.\r\n- **تحديث تلقائي أسرع وأكثر استقراراً:** تثبيت التحديثات بسلاسة في الخلفية مع إعادة تشغيل آمنة وحفظ تلقائي لقاعدة البيانات.",
   "is_force_update": false,
   "enabled": true
